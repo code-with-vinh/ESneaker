@@ -1,5 +1,9 @@
 # ESneaker
 
+> Đây là bản công khai của một dự án nhóm. Dự án được phát triển trong hai repo gốc của nhóm (backend và frontend)
+> với khoảng 190 commit, hoàn thành tháng 3/2026. Lịch sử commit không được đưa sang,
+> nên repo này chỉ chứa mã nguồn ở phiên bản cuối.
+
 Website bán giày sneaker gồm cửa hàng cho khách và trang quản trị. Khách thanh toán bằng cách quét mã VietQR, hệ thống đối chiếu giao dịch ngân hàng qua SePay và tự xác nhận đơn.
 
 ## Tính năng
